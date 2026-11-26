@@ -6,7 +6,7 @@ class CircleTestCase(unittest.TestCase):
 
     def test_area_zero(test):
         res = circle.area(0)
-        test.assertEqual(res, 1)
+        test.assertEqual(res, 0)
 
     def test_area_one(test):
         res = circle.area(1)
